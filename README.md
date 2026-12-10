@@ -34,6 +34,12 @@ Since v12 the scope is neutronics only: depletion and thermal-hydraulics were re
 
 ---
 
+## 🏆 Recognition
+
+**2nd place, ROSATOM Global HackAtom 2026** · VHTR-based small modular reactor concept for polygeneration, developed as Stellar Team from Hacettepe University (May 2026).
+
+---
+
 ## 🛠️ Technical Stack
 
 <table>
@@ -216,6 +222,17 @@ Two-stage heat treatment on a 3×5 nodal grid using **CVFDM** with temperature-d
 1D solver for downward water flow under constant heat flux using the **Homogeneous Equilibrium Model**. Predicts boiling inception and void-fraction profiles with IAPWS-97 steam tables.
 
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🆕 [Radial Temperature in a Fuel Rod by Finite Elements](https://github.com/EmreSakarya/fuel-rod-fem-heat-conduction)
+`Python` `NumPy` `Finite Element Method` `Weak Form` `Analytic Verification`
+
+Linear finite elements for steady conduction through fuel, gap and cladding, with the gap as a two-node conductance element. Checked against the exact solution for a fixed clad temperature and for convective cooling; the center-line error falls from **57.33 K** (4 fuel elements) to **0.114 K** (128), as h² ln(1/h). [Report](https://github.com/EmreSakarya/fuel-rod-fem-heat-conduction/blob/main/docs/NEM493_Project3_Report.pdf)
+
+</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
